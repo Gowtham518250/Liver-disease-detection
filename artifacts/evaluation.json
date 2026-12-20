@@ -1,0 +1,56 @@
+{
+  "dataset": "Indian Liver Patient Dataset (ILPD).csv",
+  "rows": 583,
+  "class_counts": {
+    "1_liver_patient": 416,
+    "2_not_liver_patient": 167
+  },
+  "selected_model": "random_forest",
+  "selection_metric": "mean 5-fold stratified ROC-AUC on training split",
+  "cross_validation": {
+    "logistic_regression": {
+      "mean_roc_auc": 0.7521105943991515,
+      "std_roc_auc": 0.017897952660909846,
+      "fold_scores": [
+        0.7506909894969597,
+        0.7812858783008036,
+        0.7330654420206659,
+        0.7609427609427609,
+        0.7345679012345678
+      ]
+    },
+    "random_forest": {
+      "mean_roc_auc": 0.7614154042014738,
+      "std_roc_auc": 0.022724412959586594,
+      "fold_scores": [
+        0.7175234936428967,
+        0.7732491389207807,
+        0.7663605051664754,
+        0.7671156004489338,
+        0.7828282828282829
+      ]
+    }
+  },
+  "holdout": {
+    "test_rows": 117,
+    "metrics": {
+      "accuracy": 0.6495726495726496,
+      "precision_liver_patient": 0.8181818181818182,
+      "recall_liver_patient": 0.6506024096385542,
+      "f1_liver_patient": 0.7248322147651006,
+      "roc_auc": 0.6810772501771792,
+      "confusion_matrix_labels_1_then_2": [
+        [
+          54,
+          29
+        ],
+        [
+          12,
+          22
+        ]
+      ]
+    }
+  },
+  "saved_model": "D:\\Youtube Video Automation\\ILPD_ML\\artifacts\\ilpd_classifier.joblib",
+  "warning": "Research/educational use only. This small, imbalanced dataset and holdout evaluation are not clinical validation; do not use for diagnosis."
+}
